@@ -8,7 +8,7 @@
 
 I like building software that makes something tedious simpler or starts with *I wonder if I could build that.*
 
-My work spans software engineering, workflow automation, developer tools, AI-powered applications, and native software. I care about building systems that are reliable, maintainable, privacy-conscious, and genuinely useful.
+My work spans workflow automation, developer tools, AI-powered applications, and native software. I care about building reliable, maintainable, and privacy-conscious systems that solve real problems.
 
 Sometimes that's a practical business system. Sometimes it's a weird little experiment just because it's interesting.
 
