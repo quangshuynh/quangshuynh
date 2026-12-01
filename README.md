@@ -1,4 +1,3 @@
-
 <p align="center">
   <a href="https://quanghuynh.com/">
     <img width="80%" alt="Quang Huynh" src="./assets/github-readme-header.png" />
@@ -9,26 +8,29 @@
 
 I like building software that makes something tedious simpler or starts with *I wonder if I could build that.*
 
-My work gravitates toward reliable systems, automation, developer tools, and native applications. I care about software that behaves predictably, is understandable to maintain, and solves a real problem.
+My work spans software engineering, workflow automation, developer tools, AI-powered applications, and native software. I care about building systems that are reliable, maintainable, privacy-conscious, and genuinely useful.
 
-Sometimes that's a practical system. Sometimes it's a weird little experiment just because it's interesting.
+Sometimes that's a practical business system. Sometimes it's a weird little experiment just because it's interesting.
 
-**Python · Swift · TypeScript · C# · SQL** <br>
-FastAPI · PostgreSQL · SwiftUI · React · Docker
+I'm currently building an independent software engineering and automation consultancy focused on helping businesses streamline workflows, reduce repetitive work, and improve their existing systems.
 
-## Projects
+**Python · Swift · TypeScript · JavaScript · C# · SQL**  
+FastAPI · PostgreSQL · SwiftUI · React · Docker · GitHub Actions
+
+## Selected Projects
 
 | Project | What it does |
 | --- | --- |
-| [Ordixa](https://github.com/quangshuynh/ordixa) | Local-first tool for cleaning, reconciling, and comparing Excel/CSV business exports, with rules in reusable TOML profiles and verifiable report manifests. |
-| [Hymical Forms](https://github.com/hymical/forms) | Self-hostable form backend that validates and stores submissions, then delivers HMAC-signed webhooks through an idempotent, retrying, PostgreSQL-backed worker. |
-| [ScribeKit](https://github.com/quangshuynh/scribekit) | Native macOS transcription app that captures selected apps or a microphone, transcribes on-device with Apple's speech frameworks, and writes timestamped Markdown. |
-| [DashPilot](https://github.com/quangshuynh/dashpilot) | Local-first iOS app for delivery drivers to record shifts, stacked deliveries, mileage, earnings, and expenses, with explicit JSON/CSV export. |
-| [Flipper](https://github.com/quangshuynh/flipper) | Local-first reseller toolkit for researching deals, tracking inventory, reconciling eBay sales and fees, and measuring realized profit. |
-| [GitProfileLens](https://github.com/quangshuynh/gitprofilelens) | Web app that scores a GitHub profile's presentation from 0–100 and ranks recommendations for READMEs, descriptions, topics, and pinned repositories. |
-| [Chessed](https://github.com/quangshuynh/chessed) | Chess game reviewer for Chess.com games and pasted PGN, with in-browser Stockfish analysis, move classifications, and accuracy scores. |
-| [PuzzlePress](https://github.com/quangshuynh/puzzlepress) | Deterministic Python pipeline and local studio for planning, generating, validating, and packaging print-ready puzzle books. |
-| [Repo Radar](https://github.com/quangshuynh/repo-radar) | Local-first tool that recommends GitHub repositories and open contribution opportunities from your stars, saved projects, and feedback. |
+| [Ordixa](https://github.com/quangshuynh/ordixa) | Local-first business automation toolkit for spreadsheet cleaning, data validation, financial reconciliation, and reporting. |
+| [Hymical Forms](https://github.com/hymical/forms) | Self-hostable form infrastructure with persistent submissions, signed webhooks, and reliable background delivery. |
+| [ScribeKit](https://github.com/quangshuynh/scribekit) | Native macOS application for on-device transcription of microphone and application audio. |
+| [Transcriber](https://github.com/quangshuynh/transcriber) | Private, browser-based audio and video transcription powered by Whisper, with batch processing and multiple export formats. |
+| [MediaGrab](https://github.com/quangshuynh/mediagrab) | Privacy-focused browser extension for detecting and downloading accessible media and unencrypted streams. |
+| [Flipper](https://github.com/quangshuynh/flipper) | Local-first reseller toolkit for deal research, inventory management, sales reconciliation, and profit tracking. |
+| [DashPilot](https://github.com/quangshuynh/dashpilot) | Native iOS application for delivery drivers to track shifts, mileage, earnings, and expenses. |
+| [GitProfileLens](https://github.com/quangshuynh/gitprofilelens) | GitHub profile auditing platform with deterministic scoring and actionable portfolio recommendations. |
+
+[View my full project portfolio →](https://quanghuynh.com/)
 
 <br>
 
