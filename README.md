@@ -21,14 +21,14 @@ FastAPI · PostgreSQL · SwiftUI · React · Docker · GitHub Actions
 
 | Project | What it does |
 | --- | --- |
-| [Ordixa](https://github.com/quangshuynh/ordixa) | Local-first business automation toolkit for spreadsheet cleaning, data validation, financial reconciliation, and reporting. |
-| [Hymical Forms](https://github.com/hymical/forms) | Self-hostable form infrastructure with persistent submissions, signed webhooks, and reliable background delivery. |
-| [ScribeKit](https://github.com/quangshuynh/scribekit) | Native macOS application for on-device transcription of microphone and application audio. |
-| [Transcriber](https://github.com/quangshuynh/transcriber) | Private, browser-based audio and video transcription powered by Whisper, with batch processing and multiple export formats. |
-| [MediaGrab](https://github.com/quangshuynh/mediagrab) | Privacy-focused browser extension for detecting and downloading accessible media and unencrypted streams. |
-| [Flipper](https://github.com/quangshuynh/flipper) | Local-first reseller toolkit for deal research, inventory management, sales reconciliation, and profit tracking. |
-| [DashPilot](https://github.com/quangshuynh/dashpilot) | Native iOS application for delivery drivers to track shifts, mileage, earnings, and expenses. |
-| [GitProfileLens](https://github.com/quangshuynh/gitprofilelens) | GitHub profile auditing platform with deterministic scoring and actionable portfolio recommendations. |
+| [Ordixa](https://github.com/quangshuynh/ordixa) | Local-first business automation toolkit for spreadsheet cleaning, data validation, financial reconciliation, change detection, and auditable reporting. |
+| [Transcriber](https://github.com/quangshuynh/transcriber) | Privacy-first, browser-based audio and video transcription powered by Whisper, with GPU acceleration, resumable batch processing, offline inference, and multiple export formats. |
+| [MediaGrab](https://github.com/quangshuynh/mediagrab) | Open-source, privacy-first browser extension for detecting, downloading, and organizing web media, with unencrypted HLS/DASH stream support, batch downloads, and media management. |
+| [Hymical Forms](https://github.com/hymical/forms) | Self-hostable form infrastructure with persistent submissions, signed webhooks, automated retries, and durable PostgreSQL-backed delivery. |
+| [ScribeKit](https://github.com/quangshuynh/scribekit) | Native macOS application for real-time, on-device transcription of microphone or application audio, with timestamped Markdown transcripts and searchable history. |
+| [GitProfileLens](https://github.com/quangshuynh/gitprofilelens) | GitHub portfolio auditing platform with deterministic scoring, public and authorized private repository audits, pinned project optimization, and actionable recommendations. |
+| [Flipper](https://github.com/quangshuynh/flipper) | Local-first resale intelligence platform for deal research, inventory management, listing preparation, marketplace reconciliation, and profit analysis. |
+| [DashPilot](https://github.com/quangshuynh/dashpilot) | Local-first native iOS application for delivery drivers to track shifts, deliveries, mileage, earnings, expenses, and work performance. |
 
 [View my full project portfolio →](https://quanghuynh.com/)
 
