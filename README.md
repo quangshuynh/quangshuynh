@@ -37,25 +37,4 @@ FastAPI · PostgreSQL · SwiftUI · React · Docker · GitHub Actions
 | <a href="https://quanghuynh.com/"><img src="./assets/text/portfolio2.svg" align="absmiddle" alt="Portfolio" /></a> | <a href="mailto:20378quang@gmail.com"><img src="./assets/text/email.svg" align="absmiddle" alt="Email" /></a> | <a href="https://www.linkedin.com/in/quangs/"><img src="./assets/text/linkedin.svg" align="absmiddle" alt="LinkedIn" /></a> |
 | --- | --- | --- |
 
-<details>
-  <summary>GitHub stats</summary>
 
-  <br>
-
-  <a href="https://github.com/quangshuynh">
-    <picture>
-      <source
-        media="(prefers-color-scheme: dark)"
-        srcset="https://gh-stats.com/api/quangshuynh"
-      />
-      <source
-        media="(prefers-color-scheme: light)"
-        srcset="https://gh-stats.com/api/quangshuynh"
-      />
-      <img
-        alt="Quang Huynh's GitHub stats"
-        src="https://gh-stats.com/api/quangshuynh"
-      />
-    </picture>
-  </a>
-</details>
