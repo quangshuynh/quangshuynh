@@ -46,15 +46,15 @@ FastAPI · PostgreSQL · SwiftUI · React · Docker · GitHub Actions
     <picture>
       <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://ghstats.dev/api/card?username=quangshuynh&hide_title=true"
+        srcset="https://gh-stats.com/api/quangshuynh"
       />
       <source
         media="(prefers-color-scheme: light)"
-        srcset="https://ghstats.dev/api/card?username=quangshuynh&theme=light&hide_title=true"
+        srcset="https://gh-stats.com/api/quangshuynh"
       />
       <img
         alt="Quang Huynh's GitHub stats"
-        src="https://ghstats.dev/api/card?username=quangshuynh&theme=light&hide_title=true"
+        src="https://gh-stats.com/api/quangshuynh"
       />
     </picture>
   </a>
